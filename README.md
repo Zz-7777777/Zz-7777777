@@ -19,11 +19,11 @@
   <img align="right" width="25%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/corgi.svg" alt="A corgi in brass goggles bringing a specimen into focus">
 </picture>
 
-### Precision Engineering &amp; Optical Metrology
+### Computational Mechanics &amp; Precision Systems
 
-I’m Lang, a mechanical engineer specializing in **precision instrumentation**. I design optomechanical systems and develop software for machine vision and motion control.
+I’m Lang, a mechanical engineer working in **precision mechatronics**, from optomechanical design to motion control. My simulation interests span structural and thermal finite element analysis, computational fluid dynamics and multibody dynamics.
 
-Simulation and image analysis help me trace measurement errors to their source and decide whether to refine a mechanism, recalibrate the optics or tune the controller.
+In optical metrology, my focus is on **inverse problems**. I develop machine vision and numerical optimization algorithms to infer position and orientation from images, then use those estimates to guide closed-loop motion.
 
 <br clear="right">
 
@@ -36,7 +36,7 @@ Simulation and image analysis help me trace measurement errors to their source a
 
 ### Optomechanical Design
 
-I use parametric CAD and shared datums to preserve alignment across interchangeable assemblies. Full-range clearance checks reveal where geometry limits motion.
+Repeatable optical alignment starts with a common datum reference frame. In parametric CAD, I use geometric constraints to locate interchangeable assemblies and swept-volume analysis to check clearances throughout the range of motion.
 
 <br clear="left">
 
@@ -47,7 +47,7 @@ I use parametric CAD and shared datums to preserve alignment across interchangea
 
 ### Vision &amp; Motion Control
 
-I combine camera calibration and pose estimation to guide motion from images. Cross-validation shows how measurement error varies across the field of view.
+For vision-guided positioning, I fit similarity and affine transforms by least squares. Spatial cross-validation shows whether correcting radial distortion reduces mapping error across the field of view.
 
 <br clear="left">
 
@@ -58,7 +58,7 @@ I combine camera calibration and pose estimation to guide motion from images. Cr
 
 ### Computational Mechanics
 
-I use CFD to evaluate cooling and finite element analysis to predict thermal drift and deformation. Mesh refinement and comparisons across solvers help separate physical effects from numerical error.
+To predict thermal drift, I map transient temperature fields onto quasi-static structural models. Mesh convergence studies and cross-solver comparisons help distinguish thermoelastic deformation from discretization error.
 
 <br clear="left">
 
