@@ -19,24 +19,24 @@
   <img align="right" width="25%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/corgi.svg" alt="A corgi in brass goggles bringing a specimen into focus">
 </picture>
 
-### Precision mechanics &amp; optical metrology
+### Precision Engineering &amp; Optical Metrology
 
-I’m Lang, a mechanical engineer working on precision instruments. **When a feature shifts by a pixel, what moved?** I design the fixtures that hold the part and write the software that measures it.
+I’m Lang, a mechanical engineer specializing in **precision instrumentation**. I design optomechanical systems and develop software for machine vision and motion control.
 
-I use simulation to test how a machine should respond. In a virtual alignment cell, my two-pass routine estimates orientation from images, checks a fresh frame before each correction and holds position when the image is ambiguous.
+Simulation and image analysis help me trace measurement errors to their source and decide whether to refine a mechanism, recalibrate the optics or tune the controller.
 
 <br clear="right">
 
-<h2 align="center">Selected work</h2>
+<h2 align="center">Technical Expertise</h2>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/datum-still.svg">
   <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/datum.svg" alt="A removable target holder seats on a shared mechanical datum">
 </picture>
 
-#### Changing the target without moving the stage
+### Optomechanical Design
 
-I designed two calibration holders that use the same locating surfaces as the inspection fixture. In CAD, I checked the lift-out path and the clearance between the objective and each holder across the scan.
+I use parametric CAD and shared datums to preserve alignment across interchangeable assemblies. Full-range clearance checks reveal where geometry limits motion.
 
 <br clear="left">
 
@@ -45,9 +45,9 @@ I designed two calibration holders that use the same locating surfaces as the in
   <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/grid.svg" alt="A scan highlights the outer points of a calibration grid">
 </picture>
 
-#### Checking lens calibration beyond the fitted points
+### Vision &amp; Motion Control
 
-I wrote a calibration routine that holds out a row, a column or the perimeter of a dot grid. It compares prediction errors on those points to decide whether to include radial distortion.
+I combine camera calibration and pose estimation to guide motion from images. Cross-validation shows how measurement error varies across the field of view.
 
 <br clear="left">
 
@@ -56,13 +56,13 @@ I wrote a calibration routine that holds out a row, a column or the perimeter of
   <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/bow.svg" alt="An illustrative mesh with a probe tracing the bow of a heated section">
 </picture>
 
-#### Predicting thermal bow in a precision mount
+### Computational Mechanics
 
-I ran the same thermal cycle on three meshes in COMSOL and Ansys Mechanical. In both solvers, refining the mesh changed the predicted bow proportionally more than it changed the groove width.
+I use CFD to evaluate cooling and finite element analysis to predict thermal drift and deformation. Mesh refinement and comparisons across solvers help separate physical effects from numerical error.
 
 <br clear="left">
 
-<h2 align="center">Engineering toolkit</h2>
+<h2 align="center">Engineering Toolkit</h2>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/toolkit-still.svg">
