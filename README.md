@@ -30,8 +30,8 @@ In optical metrology, my focus is on **inverse problems**. I develop machine vis
 <h2 align="center">Technical Expertise</h2>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/datum-still.svg">
-  <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/datum.svg" alt="A removable target holder seats on a shared mechanical datum">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/datum-still.svg">
+  <img align="left" width="28%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/datum.svg" alt="A lens carriage brings refracted rays into focus on a sensor">
 </picture>
 
 ### Optomechanical Design
@@ -41,8 +41,8 @@ From optical mounts to multi-axis mechanisms, I translate alignment requirements
 <br clear="left">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/grid-still.svg">
-  <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/grid.svg" alt="A scan highlights the outer points of a calibration grid">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/grid-still.svg">
+  <img align="left" width="28%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/grid.svg" alt="A moving target aligns with a reference grid under visual feedback">
 </picture>
 
 ### Vision &amp; Motion Control
@@ -51,16 +51,18 @@ Subpixel feature localization and camera calibration turn images into physical m
 
 <br clear="left">
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/bow-still.svg">
-  <img align="left" width="22%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/a50b0b11387bae1a50af0e5f8402dbb65091a4b6/bow.svg" alt="An illustrative mesh with a probe tracing the bow of a heated section">
-</picture>
-
 ### Computational Mechanics
 
 My work spans **structural mechanics**, **heat transfer**, **fluid dynamics** and **multibody dynamics**. I use finite element analysis to predict stress and thermoelastic deformation, and CFD to assess flow and convective cooling. Rigid-body models help me explore how joints and actuators govern the motion of a mechanism.
 
-<br clear="left">
+<p align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 680px)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/mechanics-compact-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/mechanics-still.svg">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/mechanics-compact.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Zz-7777777/Zz-7777777/886a31a8d0848f3841b7224d6d1cc91bc5e1908f/mechanics.svg" alt="Beam deflection, heat conduction, flow past a cylinder and slider-crank kinematics">
+</picture>
+</p>
 
 <h2 align="center">Engineering Toolkit</h2>
 
