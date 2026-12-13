@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 168" width="256" height="168" role="img" aria-label="Inspecting a bowed section on a triangular mesh"><title>Inspecting a bowed section on a triangular mesh</title>
+ <style>.d{stroke:#36637b}.i{stroke:#16364a}.g{stroke:#b5833d}.y{fill:#c18737}.b{fill:#285e7a}.f{fill:#d8e5e9}.p{fill:#f4f7f8}
+ @media(prefers-color-scheme:dark){.d{stroke:#85abbc}.i{stroke:#d9e5ec}.g{stroke:#e7b262}.y{fill:#f2c179}.b{fill:#9dc9da}.f{fill:#2e4556}.p{fill:#152331}}
+ .probe{transform:translate(128px,117px);}
+</style>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="d" opacity=".105" stroke-width=".8" d="M8 0V168M24 0V168M40 0V168M56 0V168M72 0V168M88 0V168M104 0V168M120 0V168M136 0V168M152 0V168M168 0V168M184 0V168M200 0V168M216 0V168M232 0V168M248 0V168M0 4H256M0 20H256M0 36H256M0 52H256M0 68H256M0 84H256M0 100H256M0 116H256M0 132H256M0 148H256M0 164H256"/><g class="d" opacity=".57" stroke-width="1.6"><path transform="translate(24 20)" d="M-5 0h10M0 -5v10"/><path transform="translate(232 20)" d="M-5 0h10M0 -5v10"/><path transform="translate(24 148)" d="M-5 0h10M0 -5v10"/><path transform="translate(232 148)" d="M-5 0h10M0 -5v10"/></g><defs>
+<linearGradient id="temp"><stop stop-color="#547f97"/><stop offset=".24" stop-color="#7aabb7"/><stop offset=".5" stop-color="#c89244"/><stop offset=".76" stop-color="#7aabb7"/><stop offset="1" stop-color="#547f97"/></linearGradient>
+<clipPath id="section"><path d="M43 62L88 62L88 76Q128 90 168 76L168 62H213V102Q128 132 43 102Z"/></clipPath></defs>
+<g class="d" stroke-width="1.4" opacity=".75" stroke-dasharray="4 5"><path d="M27 102H229M88 76H168"/></g>
+<path class="f" d="M43 62H88V76Q128 90 168 76V62H213V102Q128 132 43 102Z"/>
+<g clip-path="url(#section)"><rect class="heat" fill="url(#temp)" x="43" y="55" width="170" height="72" opacity=".63"/><path d="M43 61v60l15.45 -60M58.45 61v60l15.45 -60M73.9 61v60l15.45 -60M89.35 61v60l15.45 -60M104.8 61v60l15.45 -60M120.25 61v60l15.45 -60M135.7 61v60l15.45 -60M151.15 61v60l15.45 -60M166.6 61v60l15.45 -60M182.05 61v60l15.45 -60M197.5 61v60l15.45 -60M212.95 61v60M43 77Q128 110 213 77M43 89Q128 122 213 89" class="i" stroke-width="1.05" opacity=".53"/></g>
+<path class="i" stroke-width="2.2" d="M43 62H88V76Q128 90 168 76V62H213V102Q128 132 43 102Z"/>
+<g class="g" stroke-width="1.7"><path d="M88 32V54M168 32V54M88 42H168M95 38L88 42L95 46M161 38L168 42L161 46"/>
+<path d="M128 102V117M121 102H135M121 117H135"/></g>
+<g class="probe"><path d="M0 0V21" stroke-width="1.7" class="g"/><circle cy="1" r="4.4" class="y"/><circle cy="1" r="8.5" class="g" stroke-width="1.35"/></g>
+<g class="i" stroke-width="1.6"><path d="M43 107L35 120H51Z M213 107L205 120H221Z"/></g></g></svg>

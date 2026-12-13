@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 168" width="256" height="168" role="img" aria-label="A calibration plate seating on a common base"><title>A calibration plate seating on a common base</title>
+ <style>.d{stroke:#36637b}.i{stroke:#16364a}.g{stroke:#b5833d}.y{fill:#c18737}.b{fill:#285e7a}.f{fill:#d8e5e9}.p{fill:#f4f7f8}
+ @media(prefers-color-scheme:dark){.d{stroke:#85abbc}.i{stroke:#d9e5ec}.g{stroke:#e7b262}.y{fill:#f2c179}.b{fill:#9dc9da}.f{fill:#2e4556}.p{fill:#152331}}
+ .seat,</style>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="d" opacity=".105" stroke-width=".8" d="M8 0V168M24 0V168M40 0V168M56 0V168M72 0V168M88 0V168M104 0V168M120 0V168M136 0V168M152 0V168M168 0V168M184 0V168M200 0V168M216 0V168M232 0V168M248 0V168M0 4H256M0 20H256M0 36H256M0 52H256M0 68H256M0 84H256M0 100H256M0 116H256M0 132H256M0 148H256M0 164H256"/><g class="d" opacity=".57" stroke-width="1.6"><path transform="translate(24 20)" d="M-5 0h10M0 -5v10"/><path transform="translate(232 20)" d="M-5 0h10M0 -5v10"/><path transform="translate(24 148)" d="M-5 0h10M0 -5v10"/><path transform="translate(232 148)" d="M-5 0h10M0 -5v10"/></g>
+<g class="d" stroke-width="2"><path class="f" d="M26 106L79 87L229 109V122L175 145L26 122Z"/>
+<path class="p" d="M26 106L79 87L229 109L175 131Z"/><path d="M43 100L179 120L208 106M175 131V145"/>
+<g class="i p"><ellipse cx="56" cy="108" rx="7" ry="2.8"/><ellipse cx="169" cy="124" rx="7" ry="2.8"/></g></g>
+<g class="i" stroke-width="2.2"><g class="seat">
+<path class="f" d="M55 102V43L65 39L196 58V116L185 121Z"/>
+<path class="p" d="M55 102V43L185 62V121Z"/><path d="M185 62L196 58"/>
+<path class="d" d="M62 97V50L178 67V114Z" stroke-width="1.4"/>
+<g transform="translate(0 -17)"><ellipse cx="71" cy="77" rx="2.75" ry="3" class="b"/><ellipse cx="91" cy="79.85" rx="2.75" ry="3" class="b"/><ellipse cx="111" cy="82.7" rx="2.75" ry="3" class="b"/><ellipse cx="131" cy="85.55" rx="2.75" ry="3" class="b"/><ellipse cx="151" cy="88.4" rx="2.75" ry="3" class="b"/><ellipse cx="171" cy="91.25" rx="2.75" ry="3" class="b"/><ellipse cx="71" cy="87.4" rx="2.75" ry="3" class="b"/><ellipse cx="91" cy="90.25" rx="2.75" ry="3" class="b"/><ellipse cx="111" cy="93.1" rx="2.75" ry="3" class="b"/><ellipse cx="131" cy="95.95" rx="2.75" ry="3" class="b"/><ellipse cx="151" cy="98.8" rx="2.75" ry="3" class="b"/><ellipse cx="171" cy="101.65" rx="2.75" ry="3" class="b"/><ellipse cx="71" cy="97.8" rx="2.75" ry="3" class="b"/><ellipse cx="91" cy="100.65" rx="2.75" ry="3" class="b"/><ellipse cx="111" cy="103.5" rx="2.75" ry="3" class="b"/><ellipse cx="131" cy="106.35" rx="2.75" ry="3" class="b"/><ellipse cx="151" cy="109.2" rx="2.75" ry="3" class="b"/><ellipse cx="171" cy="112.05" rx="2.75" ry="3" class="b"/><ellipse cx="71" cy="108.2" rx="2.75" ry="3" class="b"/><ellipse cx="91" cy="111.05" rx="2.75" ry="3" class="b"/><ellipse cx="111" cy="113.9" rx="2.75" ry="3" class="b"/><ellipse cx="131" cy="116.75" rx="2.75" ry="3" class="b"/><ellipse cx="151" cy="119.6" rx="2.75" ry="3" class="b"/><ellipse cx="171" cy="122.45" rx="2.75" ry="3" class="b"/></g>
+<path class="g" d="M56 102L185 121" stroke-width="3"/></g></g>
+<path class="g" stroke-width="1.7" stroke-dasharray="4 5" d="M204 63V113M47 42V101"/>
+<g class="arrow g" stroke-width="2.4"><path d="M215 47V83M209 76L215 83L221 76"/></g>
+<g class="y lock"><circle cx="55" cy="102" r="4.4"/><circle cx="185" cy="121" r="4.4"/></g></g></svg>
