@@ -36,7 +36,7 @@ In optical metrology, my focus is on **inverse problems**. I develop machine vis
 
 ### Optomechanical Design
 
-Repeatable optical alignment starts with a common datum reference frame. In parametric CAD, I use geometric constraints to locate interchangeable assemblies and swept-volume analysis to check clearances throughout the range of motion.
+From optical mounts to multi-axis mechanisms, I translate alignment requirements into mechanical tolerances and constraints. Parametric CAD and kinematic analysis help me balance stiffness, positioning repeatability and range of motion.
 
 <br clear="left">
 
@@ -47,7 +47,7 @@ Repeatable optical alignment starts with a common datum reference frame. In para
 
 ### Vision &amp; Motion Control
 
-For vision-guided positioning, I fit similarity and affine transforms by least squares. Spatial cross-validation shows whether correcting radial distortion reduces mapping error across the field of view.
+Subpixel feature localization and camera calibration turn images into physical measurements. I combine pose estimation, numerical optimization and feedback control for precision alignment and coordinated multi-axis motion.
 
 <br clear="left">
 
@@ -58,7 +58,7 @@ For vision-guided positioning, I fit similarity and affine transforms by least s
 
 ### Computational Mechanics
 
-To predict thermal drift, I map transient temperature fields onto quasi-static structural models. Mesh convergence studies and cross-solver comparisons help distinguish thermoelastic deformation from discretization error.
+My work spans **structural mechanics**, **heat transfer**, **fluid dynamics** and **multibody dynamics**. I use finite element analysis to predict stress and thermoelastic deformation, and CFD to assess flow and convective cooling. Rigid-body models help me explore how joints and actuators govern the motion of a mechanism.
 
 <br clear="left">
 
